@@ -1,0 +1,26 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks & scratch
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Local data & outputs you don't want versioned
+# (campaigns.csv IS versioned intentionally — it's the benchmark dataset;
+#  remove the next line only if you regenerate large data you don't want in git)
+scratch/
